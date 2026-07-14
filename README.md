@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Abhi 👋
 
-<!--
-**abhi-iisc-code/abhi-iisc-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Chemical Sciences @ **IISc Bengaluru** (AIR 163) — researching battery materials & electrochemical energy storage. I also build AI-powered software, and I care about shipping real things over just planning them.
 
-Here are some ideas to get you started:
+🔬 Battery materials & electrochemistry
+🤖 Building AI apps with Python + Claude API
+🚀 Idea → working product, fast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech
+`Python` · `Streamlit` · `Claude API / LLMs` · `HTML/CSS` · `Git & GitHub`
+
+### 📌 Projects
+**[Disha](https://github.com/abhi-iisc-code/disha)** — an AI-powered roadmap planner. Give it a goal, get one clear, opinionated plan instead of drowning in tabs and analysis paralysis. Built with Python, Streamlit & the Claude API.
+
+*More coming soon — currently building tools at the intersection of chemistry and AI.*
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/abhinav-sharma-1b37a2253) · Open to remote opportunities 🌍
